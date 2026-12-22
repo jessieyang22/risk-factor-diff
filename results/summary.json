@@ -1,0 +1,43 @@
+{
+ "companies_parsed": 40,
+ "headings_current_total": 1801,
+ "headings_new_total": 89,
+ "headings_reworded_total": 134,
+ "headings_removed_total": 73,
+ "pct_headings_unchanged": 87.6,
+ "median_new_per_company": 1.0,
+ "median_pct_changed": 8.1,
+ "companies_with_zero_new": 12,
+ "median_item1a_words_current": 19705.0,
+ "median_flagged_per_company": 6.0,
+ "median_headings_current": 44.0,
+ "companies_ai_heading_current": 36,
+ "companies_ai_heading_prior": 29,
+ "companies_by_theme_current": {
+  "AI": 36,
+  "tariffs/trade": 14,
+  "cybersecurity": 35,
+  "climate": 21,
+  "interest rates/inflation": 4
+ },
+ "companies_by_theme_prior": {
+  "AI": 29,
+  "tariffs/trade": 10,
+  "cybersecurity": 32,
+  "climate": 21,
+  "interest rates/inflation": 5
+ },
+ "tickers_attempted": 42,
+ "tickers_failed": [
+  {
+   "ticker": "INTC",
+   "ok": false,
+   "reason": "current: Item 1A only 4 words, prior: Item 1A only 4 words"
+  },
+  {
+   "ticker": "ROKU",
+   "ok": false,
+   "reason": "ticker not in SEC map"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ticker": "INTC",
+ "cik": 50863,
+ "current": {
+  "accession": "0000050863-26-000011",
+  "doc": "intc-20251227.htm",
+  "filed": "2026-01-23",
+  "period": "2025-12-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+  "words": 4,
+  "headings": [],
+  "ok": false,
+  "reason": "Item 1A only 4 words"
+ },
+ "prior": {
+  "accession": "0000050863-25-000009",
+  "doc": "intc-20241228.htm",
+  "filed": "2025-01-31",
+  "period": "2024-12-28",
+  "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+  "words": 4,
+  "headings": [],
+  "ok": false,
+  "reason": "Item 1A only 4 words"
+ }
+}
